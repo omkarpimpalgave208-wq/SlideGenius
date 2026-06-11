@@ -1,0 +1,6 @@
+{
+  "name": "SlideGenius AI",
+  "description": "Instantly create high-quality, completely editable presentations using AI. Export directly to PPTX and PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
